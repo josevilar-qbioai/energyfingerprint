@@ -3,7 +3,7 @@
 [🇪🇸 Leer en español](README_ES.md)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19831154.svg)](https://doi.org/10.5281/zenodo.19831154)
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.19784943-blue)](https://doi.org/10.5281/zenodo.19784943)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19784943.svg)](https://doi.org/10.5281/zenodo.19784943)
 
 **mRNA thermodynamic profiling + protein language models for zero-shot missense variant classification.**
 
@@ -193,7 +193,7 @@ If you use EnergyFingerprint in your research, please cite:
 
 This code is released under the [MIT License](LICENSE).
 
-The underlying method is protected by patent EnergoRNA P202630522 (OEPM, April 2026). Use of this code for research purposes is permitted under the MIT license. Commercial use of the patented method may require a separate license — contact qmetrika@proton.me.
+The underlying method is protected by patent EnergoRNA P202630522 (OEPM, April 2026). Use of this code for research purposes is permitted under the MIT license. Commercial use of the patented method may require a separate license — contact info@qmetrika.xyz.
 
 ---
 
@@ -201,4 +201,4 @@ The underlying method is protected by patent EnergoRNA P202630522 (OEPM, April 2
 
 **Jose Antonio Vilar Sanchez**
 Independent Researcher, Madrid, Spain
-qmetrika@proton.me
+info@qmetrika.xyz

@@ -1,7 +1,7 @@
 # EnergyFingerprint
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19831154.svg)](https://doi.org/10.5281/zenodo.19831154)
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.19784943-blue)](https://doi.org/10.5281/zenodo.19784943)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19784943.svg)](https://doi.org/10.5281/zenodo.19784943)
 
 **Perfiles termodinámicos del mRNA + modelos de lenguaje de proteínas para clasificación zero-shot de variantes missense.**
 
@@ -192,7 +192,7 @@ Si utilizas EnergyFingerprint en tu investigación, por favor cita:
 
 Este código se publica bajo la [Licencia MIT](LICENSE).
 
-El método subyacente está protegido por la patente EnergoRNA P202630522 (OEPM, abril 2026). El uso de este código con fines de investigación está permitido bajo la licencia MIT. El uso comercial del método patentado puede requerir una licencia separada — contactar a qmetrika@proton.me.
+El método subyacente está protegido por la patente EnergoRNA P202630522 (OEPM, abril 2026). El uso de este código con fines de investigación está permitido bajo la licencia MIT. El uso comercial del método patentado puede requerir una licencia separada — contactar a info@qmetrika.xyz.
 
 ---
 
@@ -200,4 +200,4 @@ El método subyacente está protegido por la patente EnergoRNA P202630522 (OEPM,
 
 **Jose Antonio Vilar Sanchez**
 Investigador Independiente, Madrid, España
-qmetrika@proton.me
+info@qmetrika.xyz
