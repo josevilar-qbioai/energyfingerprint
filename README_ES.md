@@ -31,6 +31,8 @@ Cada variante se codifica como un **tensor de 11 canales × 128 nucleótidos** y
 | SCN1A | Epilepsia/Dravet | Canal Na⁺ dependiente de voltaje | 0,868 |
 | MECP2 | Síndrome de Rett | Regulador transcripcional (IDR) | 0,911 |
 
+> **Nota sobre SCN1A (0,868 frente a 0,913).** La tabla recoge las cifras del preprint ([10.5281/zenodo.19831154](https://doi.org/10.5281/zenodo.19831154)). SCN1A se reejecutó después con validación cruzada de 5 pliegues y dio un AUC out-of-fold de **0,913** (media por pliegue 0,949 ± 0,022); esa es la cifra del informe técnico del benchmark ([10.5281/zenodo.21309529](https://doi.org/10.5281/zenodo.21309529)) y la que se cita en qmetrika.xyz. Son el mismo modelo sobre las mismas variantes: cambia el esquema de validación cruzada, no el método. Aquí se mantiene el 0,868 para que el README concuerde con el preprint al que acompaña.
+
 ### Transferencia zero-shot entre genes (entrenar BRCA1 → predecir otros, sin reentrenamiento)
 
 | Gen objetivo | AUC zero-shot | Tipo de transferencia |

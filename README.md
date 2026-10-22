@@ -33,6 +33,8 @@ Each variant is encoded as an **11-channel × 128-nucleotide tensor** and classi
 | SCN1A | Epilepsy/Dravet | Voltage-gated Na⁺ channel | 0.868 |
 | MECP2 | Rett syndrome | Transcription regulator (IDR) | 0.911 |
 
+> **Note on SCN1A (0.868 vs 0.913).** The table reports the figures of the preprint ([10.5281/zenodo.19831154](https://doi.org/10.5281/zenodo.19831154)). SCN1A was later re-run with 5-fold cross-validation, giving an out-of-fold AUC of **0.913** (fold mean 0.949 ± 0.022); that is the figure reported in the benchmark technical report ([10.5281/zenodo.21309529](https://doi.org/10.5281/zenodo.21309529)) and quoted on qmetrika.xyz. Both are the same model on the same variants: they differ in the cross-validation scheme, not in the method. The 0.868 here is kept so the README matches the preprint it accompanies.
+
 ### Zero-shot cross-gene transfer (train BRCA1 → predict others, no retraining)
 
 | Target gene | Zero-shot AUC | Transfer type |
