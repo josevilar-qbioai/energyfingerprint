@@ -22,7 +22,7 @@ SOFTWARE.
 
 ---
 
-Note: The underlying method (mRNA thermodynamic fingerprinting for variant
-classification) is protected by patent EnergoRNA P202630522 (OEPM, April 2026).
-This MIT license covers the software implementation. Commercial use of the
-patented method may require a separate license.
+Note: This MIT license covers the software implementation. The underlying method
+(mRNA thermodynamic fingerprinting for variant classification) carries no patent
+restriction: a Spanish application (P202630522, OEPM, April 2026) was filed and is
+not being pursued.

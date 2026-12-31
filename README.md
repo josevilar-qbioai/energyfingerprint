@@ -14,7 +14,7 @@ EnergyFingerprint is a lightweight 1D-CNN (~228K parameters) that classifies mis
 
 Each variant is encoded as an **11-channel × 128-nucleotide tensor** and classified by a CNN with multi-head self-attention.
 
-> **Patent:** EnergoRNA P202630522 (OEPM, April 2026). The method is patent-protected; this code is released under the MIT license for research purposes.
+> **Method:** a Spanish patent application (P202630522, OEPM, April 2026) was filed for this method and is not being pursued; the method is free to use. The code is released under the MIT license.
 
 ---
 
@@ -195,7 +195,7 @@ If you use EnergyFingerprint in your research, please cite:
 
 This code is released under the [MIT License](LICENSE).
 
-The underlying method is protected by patent EnergoRNA P202630522 (OEPM, April 2026). Use of this code for research purposes is permitted under the MIT license. Commercial use of the patented method may require a separate license — contact info@qmetrika.xyz.
+The underlying method carries no patent restriction: a Spanish application (P202630522, OEPM, April 2026) was filed and is not being pursued. Use of this code is permitted under the MIT license, commercial use included. For anything about the method, write to info@qmetrika.xyz.
 
 ---
 
